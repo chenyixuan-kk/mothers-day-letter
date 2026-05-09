@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Mom</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fff7f9, #ffeef4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .flowers {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .envelope {
+      position: relative;
+      width: 280px;
+      height: 180px;
+      margin: 0 auto;
+      background: #f8c8dc;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .envelope:hover {
+      transform: scale(1.03);
+    }
+
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-left: 140px solid transparent;
+      border-right: 140px solid transparent;
+      border-top: 95px solid #f4a9c2;
+      transform-origin: top;
+      transition: transform 0.8s ease;
+      z-index: 3;
+    }
+
+    .letter {
+      position: absolute;
+      top: 20px;
+      left: 15px;
+      right: 15px;
+      height: 140px;
+      background: white;
+      border-radius: 10px;
+      padding: 18px;
+      overflow-y: auto;
+      text-align: left;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      box-sizing: border-box;
+      transform: translateY(80px);
+      opacity: 0;
+      transition: all 0.9s ease;
+      z-index: 1;
+    }
+
+    .open .flap {
+      transform: rotateX(180deg);
+    }
+
+    .open .letter {
+      transform: translateY(-120px);
+      opacity: 1;
+      z-index: 5;
+      height: 360px;
+    }
+
+    .hint {
+      margin-top: 20px;
+      color: #8b5d6b;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="flowers">🌷🌷🌷🌷🌷<br>🌷 For Mom 🌷</div>
+
+    <div class="envelope" onclick="toggleEnvelope()" id="envelope">
+      <div class="flap"></div>
+      <div class="letter">
+        <h3>Dear Mom ❤️</h3>
+        <p>
+          亲爱的妈妈，<br><br>如果要用文字来描写我对你的感情的话首先是感恩。非常感恩你是我的妈妈，我认为你是我认识的所有目前当中最优秀的母亲，但不止是母亲。感觉上帝赐给你恩赐有很多，所以让你有了非常多的身份和需要考虑的事情。<br><br>小时候一直觉得你是一位女超人，好像无所不能，没有什么问题你不能解决，但是长大了才发现其实你也是一位非常喜欢浪漫的小女生，需要保护，爱护，包容的女生。<br><br>我感觉我们一起经历了很多事情，导致我们可以理解对方，开导对方。感觉我们之间的关系也有在转变。我们不只是单单的母女，而是队友，闺蜜，和属灵道路上的陪伴者。非常感恩你的信任让我们可以互相完全坦诚地交流。你完全尊重我们，是一个非常好的聆听者，也是一位非常有智慧的女人。<br><br>今年终于开始读了你推荐的过犹不及，突然发现你好像不只读了这本书，而是把它运用到了你的生活当中。其实我非常的佩服你，在你的人生当中你其实一直在扮演不同的角色，但是你一直以来都没有放弃提升自己，让自己变得更加的强大和自信。在你身上我觉得我学到了很多，也看到了基督徒应该要有的信心。<br><br>其实小时候我对信仰有怀疑过，但是每次就会想到你靠在床边向着神祷告的样子就会让我感受到信仰对你的重要性，和你的坚持。非常感恩在你经历这一切不是那么快乐的经历的时候你还是牢牢地抓紧了神，并且靠着祂你战胜了你的恐惧，并且把你的经历变成了见证神的荣耀的见证，也变成了你的盔甲。你是勇敢，敢于突破自我的女人，这些经历让你变得更加的强大。因为上帝知道，祂的女儿飞云可以靠着神战胜自己的恐惧，你做到了。<br><br>我感觉你是被神祝福的孩子，祂爱你，并且非常为你而骄傲。你在地上一直在做作为神的女儿要做的事情，爱神，传福音，爱人。很感恩你可以抓住任何的机会把这个好消息传给你周围的人。<br><br>在这里我也想要跟你道歉，我感觉我作为孩子应该要更加的尊重你，爱护你，保护你，包容你。小时候的我可能在言语上没有思考过说出来的话导致伤害到了你。对不起妈妈。<br><br>谢谢你，因为在你这里我感受到了百分之百的不自私的爱与包容。我想我将会永远记得你的那句：我什么都不要，我只要你们仨，这句话在很多的时候给了我底气，因为我知道你爱我。也谢谢你的教导，让我认识了这个信仰，我认为你是一位成功的母亲，因为你把最重要的生命给了我，不只是物理上的，而是灵命上的也是，让我有机会不止和你是母女，而是陪伴彼此的教会里的姐妹。<br><br>希望你多多爱护自己，在意自己，因为不止我们，你自己更加值得你的爱与保护哦。希望你可以多多作为飞云，而不是我们的母亲享受这个世界，享受神的创造。最后还想要说的就是要爱护自己的身体哟，因为我们的身体就是圣灵的殿。还有就是不要忧虑关于未来，神有祂最好的安排，我们永远有神给我们兜底，所以不要惧怕，因为神与你同在。<br><br>母亲节快乐 妈妈！<br>爱你的可可，2026
+        </p>
+      </div>
+    </div>
+
+    <div class="hint">Tap the envelope to open your letter ✨</div>
+  </div>
+
+  <script>
+    function toggleEnvelope() {
+      document.getElementById('envelope').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
